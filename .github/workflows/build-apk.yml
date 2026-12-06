@@ -1,0 +1,42 @@
+# GitHub builds the app for you on every push:
+#   1. runs the unit tests   2. builds the APK   3. puts it on the Releases page
+name: Build APK
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:        # adds a "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write           # needed to publish the APK on the Releases page
+
+jobs:
+  build:
+    runs-on: ubuntu-latest  # GitHub's machine already has the Android SDK installed
+
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Make gradlew runnable   # Windows git can drop this flag
+        run: chmod +x gradlew
+
+      - name: Run unit tests
+        run: ./gradlew test
+
+      - name: Build APK
+        run: ./gradlew assembleDebug
+
+      - name: Publish APK on the Releases page
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp app/build/outputs/apk/debug/app-debug.apk DaysLeft.apk
+          gh release delete latest --yes --cleanup-tag || true
+          gh release create latest DaysLeft.apk --title "Latest build" --notes "Built from commit ${GITHUB_SHA::7}"

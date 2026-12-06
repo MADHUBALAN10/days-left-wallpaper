@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Days Left</string>
+    <string name="wallpaper_name">Days Left - Month Dots</string>
+    <string name="wallpaper_description">Black and white dots for this month and how many days are left until the month ends. Redraws itself every day at midnight.</string>
+    <string name="no_live_wallpaper_support">This phone does not let apps open the live wallpaper picker. Long-press the home screen, then Wallpapers, then Live wallpapers.</string>
+</resources>

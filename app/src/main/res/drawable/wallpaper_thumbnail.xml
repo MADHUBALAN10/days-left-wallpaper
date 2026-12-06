@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp" android:height="100dp"
+    android:viewportWidth="100" android:viewportHeight="100">
+    <path android:fillColor="#000000" android:pathData="M0,0 H100 V100 H0 Z" />
+    <!-- days already passed: solid white -->
+    <path android:fillColor="#FFFFFF" android:pathData="M13.5,26 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z M29.5,26 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z M45.5,26 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z M61.5,26 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z M77.5,26 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z M13.5,42 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z M29.5,42 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z M45.5,42 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z M61.5,42 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z" />
+    <!-- today: white ring -->
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeWidth="1.2" android:pathData="M59,42 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0 Z" />
+    <!-- days still to come: grey outline -->
+    <path android:fillColor="#00000000" android:strokeColor="#5A5A5A" android:strokeWidth="1.4" android:pathData="M77.5,42 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z M13.5,58 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z M29.5,58 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z M45.5,58 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z M61.5,58 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z M77.5,58 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z M13.5,74 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z M29.5,74 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z M45.5,74 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z M61.5,74 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z M77.5,74 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z" />
+</vector>
